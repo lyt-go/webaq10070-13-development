@@ -1,9 +1,5 @@
-import { renderBulletin } from './bulletin.js';
-const draft = document.querySelector('#draft');
-const article = document.querySelector('#published');
-draft.value = localStorage.getItem('field-bulletin') ?? '<p>北岭步道开放</p>';
-renderBulletin(article, draft.value);
-document.querySelector('#save').addEventListener('click', () => {
-  localStorage.setItem('field-bulletin', draft.value);
-  renderBulletin(article, draft.value);
-});
+// desk.js —— 现场简报编辑台入口（受控交班控制台）
+import { mountConsole } from './desk-ui.js';
+
+const root = document.querySelector('#desk-root') || document.body;
+mountConsole(root);

@@ -38,6 +38,35 @@ cd frontend
 npm run build
 ```
 
+## 现场简报编辑台 · 受控交班
+
+与上方 Vue 溯源台相互独立的一组原生 ESM 页面（同样由 Vite 构建，已在
+`vite.config.ts` 中登记为多页入口）：
+
+| 页面 | 入口 | 用途 |
+| --- | --- | --- |
+| 编辑台控制台 | `frontend/desk.html`（`desk.js` → `desk-ui.js` + `desk-store.js`） | 原编辑保存原稿、发起/撤回受控交班、发布已生效正文与公开说明；页内可切换四种身份演练全流程 |
+| 接班人办事入口 | `frontend/entry.html`（`entry.js`） | 接班人领取交班、打开校对稿、保存校对、按授权送审、核查受理/退回结论 |
+| 公开阅读区 | `frontend/public.html`、`frontend/bulletin.html`（`public.js`） | 浏览器公众只读页，只渲染已发布生效正文与公开说明 |
+
+身份可通过页顶切换器切换，也可用 URL 参数指定：`desk.html?actor=editor|successor|publisher|reader`。
+业务状态集中在 `frontend/desk-store.js` 的 `DeskStore`，持久化于
+`localStorage` 键 `field-bulletin-desk-v1`（当前身份键 `field-bulletin-actor`，
+旧原稿键 `field-bulletin` 继续同步），并在 `window.BulletinDesk.store` 暴露同一套动作。
+
+受控规则（页面渲染与打印均遵守）：
+
+- 交班单 `pending（未领取）` 时，原稿快照不进入接班人/读者的 DOM；只有接班人
+  `accept` 且 `open` 过一次、交班仍为 `accepted` 时，校对稿才以 textarea 值形式渲染。
+- 公开阅读区的 `#published` 只来自 `published`（已生效正文）；发布“公开说明”只追加
+  notices，不改变正文——没有新的发布决定时，公众仍只看到原生效版本。
+- 送审单带发起时刻授权快照，经 `sending → delivered → accepted/returned` 流转；
+  投递到达时若交班已被撤回，判为 `returned / REVOKED_BEFORE_DELIVERY` 并记录退回原因；
+  撤回前已 `accepted` 的历史回执永久可查，但撤回后任何再次送审都返回
+  `AUTH_REVOKED` 且不产生新送审单。
+- `desk.css` 的 `@media print` 在控制台页只输出 `#public-reading`，角色工作台
+  （含交班/校对/送审节点）一律不打印；无权内容在普通页面也不会创建 DOM 节点。
+
 ## 业务模块
 
 | 模块 | 目录 | 业务对象 | 主要字段 |

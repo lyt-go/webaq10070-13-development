@@ -1,0 +1,432 @@
+[
+  {
+    "name": "A 初始身份为原编辑",
+    "ok": true,
+    "extra": ""
+  },
+  {
+    "name": "A 公开区初始显示已发布默认正文",
+    "ok": true,
+    "extra": ""
+  },
+  {
+    "name": "A 交班单编号与未领取状态",
+    "ok": true,
+    "extra": ""
+  },
+  {
+    "name": "A 接班人看到未领取交班",
+    "ok": true,
+    "extra": ""
+  },
+  {
+    "name": "A 未领取交班对接班人: 页面可见文本不含密句",
+    "ok": true,
+    "extra": "SECRET-ALPHA-校对原稿密句-9f3k2m"
+  },
+  {
+    "name": "A 未领取交班对接班人: 序列化 DOM 不含密句",
+    "ok": true,
+    "extra": "SECRET-ALPHA-校对原稿密句-9f3k2m"
+  },
+  {
+    "name": "A 未领取交班打印结果: 页面可见文本不含密句",
+    "ok": true,
+    "extra": "SECRET-ALPHA-校对原稿密句-9f3k2m"
+  },
+  {
+    "name": "A 未领取交班打印结果: 序列化 DOM 不含密句",
+    "ok": true,
+    "extra": "SECRET-ALPHA-校对原稿密句-9f3k2m"
+  },
+  {
+    "name": "A 打印样式隐藏角色工作台",
+    "ok": true,
+    "extra": "none"
+  },
+  {
+    "name": "A 接受后状态为已接受",
+    "ok": true,
+    "extra": ""
+  },
+  {
+    "name": "A 打开后校对框带出交班原稿快照",
+    "ok": true,
+    "extra": ""
+  },
+  {
+    "name": "A 校对修改已保存",
+    "ok": true,
+    "extra": ""
+  },
+  {
+    "name": "A 送审单进入已送达待受理",
+    "ok": true,
+    "extra": ""
+  },
+  {
+    "name": "A 发布人员受理并开具回执",
+    "ok": true,
+    "extra": "受理回执 HZ-001 · 回执时间 2026-12-10 16:56:31"
+  },
+  {
+    "name": "A 交班状态变为已撤回",
+    "ok": true,
+    "extra": ""
+  },
+  {
+    "name": "A 撤回原因展示",
+    "ok": true,
+    "extra": ""
+  },
+  {
+    "name": "A 新公开说明已发布",
+    "ok": true,
+    "extra": ""
+  },
+  {
+    "name": "A 重开入口后看到已撤回交班",
+    "ok": true,
+    "extra": ""
+  },
+  {
+    "name": "A 核查结论：送审已被受理（历史可查）",
+    "ok": true,
+    "extra": "核查结论：送审已被受理发布人员已于 2026-12-10 16:56:31 受理（回执编号 HZ-001），受理早于原编辑 2026-12-10 16:56:31 的撤回；受理结果作为历史记录仍然有效，可继续查询回执。"
+  },
+  {
+    "name": "A 历史回执仍展示",
+    "ok": true,
+    "extra": ""
+  },
+  {
+    "name": "A 撤回后校对稿 DOM 已移除",
+    "ok": true,
+    "extra": ""
+  },
+  {
+    "name": "A 撤权后接班人入口不再含校对密句: 页面可见文本不含密句",
+    "ok": true,
+    "extra": "SECRET-BETA-接班人修改密句-7q2z9x"
+  },
+  {
+    "name": "A 撤权后接班人入口不再含校对密句: 序列化 DOM 不含密句",
+    "ok": true,
+    "extra": "SECRET-BETA-接班人修改密句-7q2z9x"
+  },
+  {
+    "name": "A 旧资格再次送审被拒绝并说明",
+    "ok": true,
+    "extra": "交班单 JB-001 已于 2026-12-10 16:56:31 被原编辑撤回，接班人授权已终止。可以查看此前已受理的历史结果，但不能凭原资格再次送审。"
+  },
+  {
+    "name": "A 拒绝后仍只有一张送审单",
+    "ok": true,
+    "extra": ""
+  },
+  {
+    "name": "A 不存在 sub2",
+    "ok": true,
+    "extra": ""
+  },
+  {
+    "name": "A 接班人入口打印: 页面可见文本不含密句",
+    "ok": true,
+    "extra": "SECRET-ALPHA-校对原稿密句-9f3k2m"
+  },
+  {
+    "name": "A 接班人入口打印: 序列化 DOM 不含密句",
+    "ok": true,
+    "extra": "SECRET-ALPHA-校对原稿密句-9f3k2m"
+  },
+  {
+    "name": "A 接班人入口打印: 页面可见文本不含密句",
+    "ok": true,
+    "extra": "SECRET-BETA-接班人修改密句-7q2z9x"
+  },
+  {
+    "name": "A 接班人入口打印: 序列化 DOM 不含密句",
+    "ok": true,
+    "extra": "SECRET-BETA-接班人修改密句-7q2z9x"
+  },
+  {
+    "name": "A public.html 公开正文仍是已生效版本",
+    "ok": true,
+    "extra": "北岭步道开放"
+  },
+  {
+    "name": "A public.html 公开说明独立展示",
+    "ok": true,
+    "extra": ""
+  },
+  {
+    "name": "A public.html 正文容器不含说明文案",
+    "ok": true,
+    "extra": ""
+  },
+  {
+    "name": "A public.html 打印: 页面可见文本不含密句",
+    "ok": true,
+    "extra": "SECRET-ALPHA-校对原稿密句-9f3k2m"
+  },
+  {
+    "name": "A public.html 打印: 序列化 DOM 不含密句",
+    "ok": true,
+    "extra": "SECRET-ALPHA-校对原稿密句-9f3k2m"
+  },
+  {
+    "name": "A public.html 打印: 页面可见文本不含密句",
+    "ok": true,
+    "extra": "SECRET-BETA-接班人修改密句-7q2z9x"
+  },
+  {
+    "name": "A public.html 打印: 序列化 DOM 不含密句",
+    "ok": true,
+    "extra": "SECRET-BETA-接班人修改密句-7q2z9x"
+  },
+  {
+    "name": "A bulletin.html 公开正文仍是已生效版本",
+    "ok": true,
+    "extra": "北岭步道开放"
+  },
+  {
+    "name": "A bulletin.html 公开说明独立展示",
+    "ok": true,
+    "extra": ""
+  },
+  {
+    "name": "A bulletin.html 正文容器不含说明文案",
+    "ok": true,
+    "extra": ""
+  },
+  {
+    "name": "A bulletin.html 打印: 页面可见文本不含密句",
+    "ok": true,
+    "extra": "SECRET-ALPHA-校对原稿密句-9f3k2m"
+  },
+  {
+    "name": "A bulletin.html 打印: 序列化 DOM 不含密句",
+    "ok": true,
+    "extra": "SECRET-ALPHA-校对原稿密句-9f3k2m"
+  },
+  {
+    "name": "A bulletin.html 打印: 页面可见文本不含密句",
+    "ok": true,
+    "extra": "SECRET-BETA-接班人修改密句-7q2z9x"
+  },
+  {
+    "name": "A bulletin.html 打印: 序列化 DOM 不含密句",
+    "ok": true,
+    "extra": "SECRET-BETA-接班人修改密句-7q2z9x"
+  },
+  {
+    "name": "B 核查结论：撤权后才尝试到达",
+    "ok": true,
+    "extra": "核查结论：撤权后才尝试到达，此前未真正送达投递到达时刻 2026-12-10 16:56:35 晚于撤回时刻 2026-12-10 16:56:34；该稿未获准进入发布台，具体退回原因见下方。"
+  },
+  {
+    "name": "B 可见退回原因",
+    "ok": true,
+    "extra": "退回原因：交班单 JB-001 已于 2026-12-10 16:56:34 被原编辑撤回，送审授权终止；本次投递在撤权之后才尝试到达，此前未真正送达发布台，故退回。"
+  },
+  {
+    "name": "B 没有受理回执",
+    "ok": true,
+    "extra": ""
+  },
+  {
+    "name": "B 重开入口仍显示撤权未送达结论",
+    "ok": true,
+    "extra": "核查结论：撤权后才尝试到达，此前未真正送达投递到达时刻 2026-12-10 16:56:35 晚于撤回时刻 2026-12-10 16:56:34；该稿未获准进入发布台，具体退回原因见下方。"
+  },
+  {
+    "name": "B 再次送审仍被拒绝",
+    "ok": true,
+    "extra": ""
+  },
+  {
+    "name": "B 始终只有一张送审单",
+    "ok": true,
+    "extra": ""
+  },
+  {
+    "name": "B 接班人入口页面与序列化 DOM: 页面可见文本不含密句",
+    "ok": true,
+    "extra": "SECRET-EPSILON-撤权后未送达密句-4d7c"
+  },
+  {
+    "name": "B 接班人入口页面与序列化 DOM: 序列化 DOM 不含密句",
+    "ok": true,
+    "extra": "SECRET-EPSILON-撤权后未送达密句-4d7c"
+  },
+  {
+    "name": "B 接班人入口打印: 页面可见文本不含密句",
+    "ok": true,
+    "extra": "SECRET-EPSILON-撤权后未送达密句-4d7c"
+  },
+  {
+    "name": "B 接班人入口打印: 序列化 DOM 不含密句",
+    "ok": true,
+    "extra": "SECRET-EPSILON-撤权后未送达密句-4d7c"
+  },
+  {
+    "name": "B 公开区只显示已生效正文",
+    "ok": true,
+    "extra": ""
+  },
+  {
+    "name": "C 读者身份生效",
+    "ok": true,
+    "extra": ""
+  },
+  {
+    "name": "C 读者视图无交班卡片",
+    "ok": true,
+    "extra": ""
+  },
+  {
+    "name": "C 读者编辑台页面: 页面可见文本不含密句",
+    "ok": true,
+    "extra": "SECRET-UNCLAIMED-未领取密稿-8h3j"
+  },
+  {
+    "name": "C 读者编辑台页面: 序列化 DOM 不含密句",
+    "ok": true,
+    "extra": "SECRET-UNCLAIMED-未领取密稿-8h3j"
+  },
+  {
+    "name": "C 读者编辑台打印: 页面可见文本不含密句",
+    "ok": true,
+    "extra": "SECRET-UNCLAIMED-未领取密稿-8h3j"
+  },
+  {
+    "name": "C 读者编辑台打印: 序列化 DOM 不含密句",
+    "ok": true,
+    "extra": "SECRET-UNCLAIMED-未领取密稿-8h3j"
+  },
+  {
+    "name": "C 公开阅读区: 页面可见文本不含密句",
+    "ok": true,
+    "extra": "SECRET-UNCLAIMED-未领取密稿-8h3j"
+  },
+  {
+    "name": "C 公开阅读区: 序列化 DOM 不含密句",
+    "ok": true,
+    "extra": "SECRET-UNCLAIMED-未领取密稿-8h3j"
+  },
+  {
+    "name": "C 公开阅读区打印: 页面可见文本不含密句",
+    "ok": true,
+    "extra": "SECRET-UNCLAIMED-未领取密稿-8h3j"
+  },
+  {
+    "name": "C 公开阅读区打印: 序列化 DOM 不含密句",
+    "ok": true,
+    "extra": "SECRET-UNCLAIMED-未领取密稿-8h3j"
+  },
+  {
+    "name": "C 未领取卡片存在但无校对框",
+    "ok": true,
+    "extra": ""
+  },
+  {
+    "name": "C 接班人领取前页面: 页面可见文本不含密句",
+    "ok": true,
+    "extra": "SECRET-UNCLAIMED-未领取密稿-8h3j"
+  },
+  {
+    "name": "C 接班人领取前页面: 序列化 DOM 不含密句",
+    "ok": true,
+    "extra": "SECRET-UNCLAIMED-未领取密稿-8h3j"
+  },
+  {
+    "name": "C 接班人领取前打印: 页面可见文本不含密句",
+    "ok": true,
+    "extra": "SECRET-UNCLAIMED-未领取密稿-8h3j"
+  },
+  {
+    "name": "C 接班人领取前打印: 序列化 DOM 不含密句",
+    "ok": true,
+    "extra": "SECRET-UNCLAIMED-未领取密稿-8h3j"
+  },
+  {
+    "name": "C 领取打开后接班人可读到原稿",
+    "ok": true,
+    "extra": ""
+  },
+  {
+    "name": "D 发布台可见送审稿正文",
+    "ok": true,
+    "extra": ""
+  },
+  {
+    "name": "D 发布人员退回原因留痕",
+    "ok": true,
+    "extra": ""
+  },
+  {
+    "name": "D 接班人重开看到退回原因",
+    "ok": true,
+    "extra": ""
+  },
+  {
+    "name": "D 接班人视图不渲染送审正文留档",
+    "ok": true,
+    "extra": ""
+  },
+  {
+    "name": "E window.BulletinDesk API 可用",
+    "ok": true,
+    "extra": ""
+  },
+  {
+    "name": "E 未接受不能送审",
+    "ok": true,
+    "extra": "NOT_ACCEPTED"
+  },
+  {
+    "name": "E 送审初始 phase=sending 且授权快照有效",
+    "ok": true,
+    "extra": ""
+  },
+  {
+    "name": "E 撤回后投递判为 returned",
+    "ok": true,
+    "extra": "returned"
+  },
+  {
+    "name": "E 原因码为撤权前未送达",
+    "ok": true,
+    "extra": "REVOKED_BEFORE_DELIVERY"
+  },
+  {
+    "name": "E 撤权后再送返回 AUTH_REVOKED",
+    "ok": true,
+    "extra": "AUTH_REVOKED"
+  },
+  {
+    "name": "E 拒绝未产生新送审单",
+    "ok": true,
+    "extra": "1"
+  },
+  {
+    "name": "E 发布公开说明不改变已生效正文",
+    "ok": true,
+    "extra": ""
+  },
+  {
+    "name": "E 公开说明计数为 1",
+    "ok": true,
+    "extra": ""
+  },
+  {
+    "name": "E 状态已持久化到 localStorage",
+    "ok": true,
+    "extra": ""
+  },
+  {
+    "name": "浏览器无 JS 错误/console.error",
+    "ok": true,
+    "extra": ""
+  }
+]
